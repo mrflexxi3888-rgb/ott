@@ -1,0 +1,30 @@
+{
+  "siteName": "CineBloom OTT",
+  "tagline": "Cute vibes, endless stories 🌸",
+  "heroMessage": "Stream movies, series, animation, reality, and more in one playful universe.",
+  "categories": [
+    "Trending Now",
+    "Family Time",
+    "Romance",
+    "Thriller",
+    "Anime",
+    "Documentary"
+  ],
+  "notices": [
+    {
+      "title": "New Weekend Marathon",
+      "message": "Watch 4 titles and unlock surprise recommendations!"
+    },
+    {
+      "title": "Kids Mode Updated",
+      "message": "Safer and smarter with handpicked shows this week."
+    }
+  ],
+  "featuredIds": [
+    155,
+    603,
+    13,
+    278,
+    157336
+  ]
+}

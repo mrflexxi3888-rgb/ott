@@ -1,0 +1,9 @@
+{
+  "name": "ott-platform",
+  "version": "1.0.0",
+  "description": "Cute OTT platform with admin panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

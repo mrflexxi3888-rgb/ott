@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineBloom OTT</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-blur"></div>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">🎬🌸</span>
+        <div>
+          <h1 id="siteName">CineBloom OTT</h1>
+          <p id="tagline">Cute vibes, endless stories</p>
+        </div>
+      </div>
+      <div class="actions">
+        <input id="searchInput" placeholder="Search movies, series, people..." />
+        <button id="adminOpen" class="outline">Admin Panel</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero glass">
+        <h2 id="heroMessage"></h2>
+        <div id="noticeBoard" class="notices"></div>
+      </section>
+
+      <section class="glass section-head">
+        <h3>Categories</h3>
+        <div id="categories" class="chips"></div>
+      </section>
+
+      <section class="grid-section">
+        <div class="section-title">
+          <h3>Popular Movies</h3>
+          <button id="refreshMovies" class="outline">Refresh</button>
+        </div>
+        <div id="moviesGrid" class="card-grid"></div>
+      </section>
+
+      <section class="grid-section">
+        <div class="section-title">
+          <h3>Popular Series</h3>
+          <button id="refreshSeries" class="outline">Refresh</button>
+        </div>
+        <div id="seriesGrid" class="card-grid"></div>
+      </section>
+
+      <section class="grid-section">
+        <div class="section-title">
+          <h3>Search Results</h3>
+        </div>
+        <div id="searchGrid" class="card-grid"></div>
+      </section>
+    </main>
+
+    <dialog id="adminModal">
+      <div class="admin-shell">
+        <h3>Admin Control Center</h3>
+        <p>Manage notices, categories, and homepage messages.</p>
+        <input type="password" id="adminPassword" placeholder="Admin password" />
+        <button id="adminLogin">Login</button>
+        <div id="adminEditor" class="hidden">
+          <textarea id="contentEditor" rows="18"></textarea>
+          <button id="saveContent">Save Content</button>
+        </div>
+        <button id="closeAdmin" class="outline">Close</button>
+      </div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
